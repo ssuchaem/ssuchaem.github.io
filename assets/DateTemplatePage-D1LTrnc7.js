@@ -1,1 +1,0 @@
-import{b as e,j as o}from"./index-BiSUoKPW.js";import{M as m}from"./MarkdownPost-3Sy3t5KL.js";import"./Header-CKhmJJgX.js";import"./Container-Dg3-BEFx.js";import"./index-CFBeF0xe.js";const r=t=>!!t&&t!=="."&&t!==".."&&!t.includes("/"),c=()=>{const{index:t}=e(),a=r(t)?`/db/date/${t}.md`:null;return o(m,{path:a,imageMaxWidth:"25%"})};export{c as default};

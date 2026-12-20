@@ -1,0 +1,1 @@
+import{b as a,j as e}from"./index-Bw3PilvJ.js";import{M as r}from"./MarkdownPost-D6T2iGAU.js";import"./Header-Bj8FvYUk.js";import"./SecureImage-C4N3yqek.js";import"./axios-dwS1Aw0l.js";import"./index-B1D1e6_6.js";const m=t=>!!t&&t!=="."&&t!==".."&&!t.includes("/"),l=()=>{const{index:t}=a(),o=m(t)?`/db/date/${t}.md`:null;return e(r,{path:o})};export{l as default};
